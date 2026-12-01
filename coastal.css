@@ -1,27 +1,43 @@
 
 /* Los Roques — editorial costero */
-:root{--ink:#203e45;--ink2:#204c54;--aqua:#a34b32;--white:#203e45;--muted:#536466;--line:#d8cbbb;--shadow:0 12px 32px rgba(47,56,48,.08)}
-html{background:#f8f3e9;color-scheme:light}
-body{background:#f8f3e9;color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+:root{--ink:#101c2b;--ink2:#18334f;--aqua:#0056b8;--white:#101c2b;--muted:#485465;--line:#dce2e9;--shadow:0 12px 32px rgba(47,56,48,.08)}
+html{background:#ffffff;color-scheme:light}
+body{background:#ffffff;color:var(--ink);font-family:Arial,Helvetica,sans-serif}
 body::before{display:none}
-.site-header{background:#fffcf6;border-bottom:1px solid #ded3c4;backdrop-filter:none;-webkit-backdrop-filter:none}
-.brand{color:#203e45;letter-spacing:.015em}.brand span{color:#a34b32}.brand .brand-mark{color:#fff8ef;background:#a34b32;border-radius:2px;box-shadow:none}
-.nav-links a{color:#203e45;border-radius:0}.nav-links a:hover{color:#a34b32;background:#eee3d4}.nav-links .nav-cta,.nav-links .nav-cta:hover{background:#203e45;color:#fffaf1}
-.stay-banner{background:#eadccd;border-color:#d8cbbb}.stay-banner strong{color:#203e45}.stay-banner span{color:#526365}.stay-banner .book-now{background:#a34b32;color:#fffaf1;border-radius:3px}.stay-banner .hotel-link{color:#873e2b}
-h1,h2,.cta h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.045em;line-height:1.03}
-h1 .soft{color:#536466;font-weight:400}h1 .aqua{color:#a34b32}
-.eyebrow,.section-kicker{color:#873e2b;letter-spacing:.13em}.eyebrow{border:0;border-bottom:1px solid #b99b7b;border-radius:0;background:none;padding:7px 0}.eyebrow::before{background:#a34b32;box-shadow:none}
-.lead,.section-head p{color:#536466}.lead strong{color:#203e45}
-.booking-callout{border:0;border-left:3px solid #a34b32;border-radius:0;background:#eee4d5}.booking-callout strong{color:#203e45}.booking-callout p{color:#536466}.booking-callout a{color:#873e2b}
-.btn{border-radius:3px;box-shadow:none}.btn-primary,.btn-primary:hover{background:#a34b32;color:#fffaf1;box-shadow:none}.btn-primary:hover{background:#803d2a}.btn-ghost{color:#203e45;border:1px solid #8c9b96;background:transparent}.btn-ghost:hover{color:#203e45;background:#eee4d5;border-color:#203e45}
-.micro-copy{color:#536466}.micro-copy span::before{color:#a34b32}
-.photo-frame{border-radius:2px;border:0;background:#d8e2df;box-shadow:none}.photo-frame::after{background:linear-gradient(180deg,transparent 45%,rgba(15,35,41,.75))}.photo-label{color:#fffaf1}.photo-label small{color:#fffaf1}.photo-badge{border-radius:2px;background:#203e45;color:#fffaf1;backdrop-filter:none}.photo-credit{color:#536466}
-.card,.product-card,.partner{border:1px solid #d8cbbb;border-radius:2px;background:#fffcf6;box-shadow:none}.card-icon{border-radius:2px;background:#eee4d5;color:#873e2b}.card p,.product-body p,.partner p{color:#536466}.card a,.product-links .official,.partner-links a{color:#873e2b}.card h3,.product-body h3,.partner h3{color:#203e45}
-.product-card:hover{border-color:#a34b32;transform:translateY(-2px)}.product-image{background:#e6e8e0}.product-image::after{background:#fffcf6;border:1px solid #d8cbbb;color:#203e45;border-radius:2px}.product-image img{filter:none}.product-tag{color:#873e2b}.product-links .consult{background:#203e45;color:#fffaf1;border-radius:2px}
-.availability-badge{border:1px solid #b8c6bc;background:#e4ebe2;color:#304e42;border-radius:2px}.availability-badge::before{background:#47715b;box-shadow:none}
-.full-line{border:1px solid #d8cbbb;background:#eee4d5;border-radius:2px}.full-line p{color:#536466}.model-list span{border:1px solid #d8cbbb;background:#fffcf6;color:#203e45;border-radius:2px}
-.roques-feature{border:0;border-radius:2px;box-shadow:none;background:#203e45}.roques-content h2{color:#fffaf1}.roques-content .section-kicker{color:#f3c4a8}.roques-content p{color:#fffaf1}.pill{color:#fffaf1;border-radius:2px;background:rgba(15,35,41,.65)}
-.partner small{color:#536466}.cta{border:0;border-radius:2px;background:#203e45;color:#fffaf1;box-shadow:none}.cta p{color:#e6eae2}.cta .btn-primary{background:#fffaf1;color:#203e45}.cta .btn-primary:hover{background:#eadccd}
-footer{border-color:#d8cbbb;color:#536466}footer a{color:#203e45;text-decoration:underline;text-underline-offset:3px}.visit-counter{background:transparent;border:0}
-a:focus-visible{outline:2px solid #a34b32;outline-offset:4px}
+.site-header{background:#ffffff;border-bottom:1px solid #dce2e9;backdrop-filter:none;-webkit-backdrop-filter:none}
+.brand{color:#101c2b;letter-spacing:.015em}.brand span{color:#0056b8}.brand .brand-mark{color:#ffffff;background:#0056b8;border-radius:2px;box-shadow:none}
+.nav-links a{color:#101c2b;border-radius:0}.nav-links a:hover{color:#0056b8;background:#f0f3f7}.nav-links .nav-cta,.nav-links .nav-cta:hover{background:#101c2b;color:#ffffff}
+.stay-banner{background:#eef2f6;border-color:#dce2e9}.stay-banner strong{color:#101c2b}.stay-banner span{color:#485465}.stay-banner .book-now{background:#0056b8;color:#ffffff;border-radius:3px}.stay-banner .hotel-link{color:#0056b8}
+h1,h2,.cta h2{font-family:Arial,Helvetica,sans-serif;font-weight:800;letter-spacing:-.045em;line-height:1.03}
+h1 .soft{color:#485465;font-weight:400}h1 .aqua{color:#0056b8}
+.eyebrow,.section-kicker{color:#0056b8;letter-spacing:.13em}.eyebrow{border:0;border-bottom:1px solid #9daab9;border-radius:0;background:none;padding:7px 0}.eyebrow::before{background:#0056b8;box-shadow:none}
+.lead,.section-head p{color:#485465}.lead strong{color:#101c2b}
+.booking-callout{border:0;border-left:3px solid #0056b8;border-radius:0;background:#f2f5f8}.booking-callout strong{color:#101c2b}.booking-callout p{color:#485465}.booking-callout a{color:#0056b8}
+.btn{border-radius:3px;box-shadow:none}.btn-primary,.btn-primary:hover{background:#0056b8;color:#ffffff;box-shadow:none}.btn-primary:hover{background:#003e85}.btn-ghost{color:#101c2b;border:1px solid #9daab9;background:transparent}.btn-ghost:hover{color:#101c2b;background:#f2f5f8;border-color:#101c2b}
+.micro-copy{color:#485465}.micro-copy span::before{color:#0056b8}
+.photo-frame{border-radius:2px;border:0;background:#e5eaf0;box-shadow:none}.photo-frame::after{background:linear-gradient(180deg,transparent 45%,rgba(15,35,41,.75))}.photo-label{color:#ffffff}.photo-label small{color:#ffffff}.photo-badge{border-radius:2px;background:#101c2b;color:#ffffff;backdrop-filter:none}.photo-credit{color:#485465}
+.card,.product-card,.partner{border:1px solid #dce2e9;border-radius:2px;background:#ffffff;box-shadow:none}.card-icon{border-radius:2px;background:#f2f5f8;color:#0056b8}.card p,.product-body p,.partner p{color:#485465}.card a,.product-links .official,.partner-links a{color:#0056b8}.card h3,.product-body h3,.partner h3{color:#101c2b}
+.product-card:hover{border-color:#0056b8;transform:translateY(-2px)}.product-image{background:#f4f6f8}.product-image::after{background:#ffffff;border:1px solid #dce2e9;color:#101c2b;border-radius:2px}.product-image img{filter:none}.product-tag{color:#0056b8}.product-links .consult{background:#101c2b;color:#ffffff;border-radius:2px}
+.availability-badge{border:1px solid #c6d9cc;background:#edf5ef;color:#225238;border-radius:2px}.availability-badge::before{background:#47715b;box-shadow:none}
+.full-line{border:1px solid #dce2e9;background:#f2f5f8;border-radius:2px}.full-line p{color:#485465}.model-list span{border:1px solid #dce2e9;background:#ffffff;color:#101c2b;border-radius:2px}
+.roques-feature{border:0;border-radius:2px;box-shadow:none;background:#101c2b}.roques-content h2{color:#ffffff}.roques-content .section-kicker{color:#ffffff}.roques-content p{color:#ffffff}.pill{color:#ffffff;border-radius:2px;background:rgba(15,35,41,.65)}
+.partner small{color:#485465}.cta{border:0;border-radius:2px;background:#101c2b;color:#ffffff;box-shadow:none}.cta p{color:#e6edf5}.cta .btn-primary{background:#ffffff;color:#101c2b}.cta .btn-primary:hover{background:#eef2f6}
+footer{border-color:#dce2e9;color:#485465}footer a{color:#101c2b;text-decoration:underline;text-underline-offset:3px}.visit-counter{background:transparent;border:0}
+a:focus-visible{outline:2px solid #0056b8;outline-offset:4px}
 @media(max-width:720px){.photo-frame{border-radius:2px}.site-header .nav{gap:8px}.roques-content{padding:24px}}
+
+/* Commercial storefront */
+.hero{min-height:0;gap:38px;padding:48px 0 62px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.hero h1{font-size:clamp(40px,5vw,70px);line-height:1.03}
+.hero-photo{min-height:500px}.photo-frame{inset:0 0 22px}
+.hero .lead{font-size:18px;line-height:1.55}
+.hero .booking-callout{background:#f4f6f8;border-left:3px solid #0056b8}
+.section{padding:58px 0}.section-head{margin-bottom:24px}
+h2{font-size:clamp(30px,4vw,48px)}
+.commercial-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#dce2e9;border:1px solid #dce2e9;margin:0 auto 36px}
+.commercial-links a{display:flex;flex-direction:column;align-items:flex-start;gap:12px;min-height:140px;padding:24px;background:#fff;text-decoration:none;color:#101c2b}
+.commercial-links a:hover{background:#f4f6f8}.commercial-links strong{font-size:23px;letter-spacing:-.03em}.commercial-links small{color:#485465;font-size:14px;line-height:1.5}.commercial-links span{color:#0056b8;font-weight:700;font-size:14px;margin-top:auto}
+.nav-links a{font-size:14px}.nav-links .nav-cta{background:#0056b8}.stay-banner{background:#101c2b;border:0}.stay-banner strong,.stay-banner span,.stay-banner .hotel-link{color:#fff}.stay-banner .book-now{background:#fff;color:#101c2b}
+.product-card{border:1px solid #dce2e9}.product-image{background:#f4f6f8}.product-image img{width:92%;height:92%}.product-links .consult{background:#0056b8}.product-body h3 a{color:inherit}
+@media(max-width:960px){.hero{grid-template-columns:1fr}.hero-photo{min-height:420px}}
+@media(max-width:720px){.hero{padding:32px 0;gap:24px}.hero-photo{min-height:330px}.commercial-links{grid-template-columns:1fr}.commercial-links a{min-height:110px;padding:18px}.section{padding:42px 0}}
